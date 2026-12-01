@@ -4,7 +4,7 @@
 
 An independent proof of work developed by Jai Chawla for the Strategy & Operations Lead opportunity at Provision Labs.
 
-**[Explore the live application](YOUR_GITHUB_PAGES_URL)**
+**[Explore the live application](https://jai310.github.io/Physical_AI_Strategy-/)**
 
 ## 01. The thesis
 
